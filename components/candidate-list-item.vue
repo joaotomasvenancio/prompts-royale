@@ -12,7 +12,7 @@ const promptIndex = computed(() =>
 
 function getScoreColor(score: number) {
     if (score > 80)
-        return 'bg-emerald-1/50 ring-emerald-4/50 text-emerald-6'
+        return 'bg-orange-1/50 ring-orange-4/50 text-orange-6'
     if (score >= 50)
         return 'bg-orange-1/50 ring-orange-4/50 text-orange-6'
     return 'bg-red-1/50 ring-red-4/50 text-red-6'
@@ -20,7 +20,7 @@ function getScoreColor(score: number) {
 
 function getRingColor(score: number) {
     if (score > 80)
-        return 'ring-emerald-3 bg-emerald-50/75'
+        return 'ring-orange-3 bg-orange-50/75'
     if (score >= 50)
         return 'ring-orange-3 bg-orange-50/75'
     return 'ring-red-4/50 bg-red-50/75'

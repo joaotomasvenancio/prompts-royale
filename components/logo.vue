@@ -9,6 +9,6 @@
         transition
         @click="navigateTo('/')"
     >
-        Prompts<span text-indigo-6>Royale</span>
+        Prompts<span text-orange-6>Royale</span>
     </div>
 </template>

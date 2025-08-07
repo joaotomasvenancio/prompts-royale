@@ -24,7 +24,7 @@ function onClearCandidates() {
                     Add new
                 </UButton>
 
-                <UButton icon="i-tabler-sparkles text-indigo" color="white" :loading="isGeneratingPromptCandidates" @click="isGeneratingCandidatesModalOpen = true">
+                <UButton icon="i-tabler-sparkles text-orange" color="white" :loading="isGeneratingPromptCandidates" @click="isGeneratingCandidatesModalOpen = true">
                     Generate prompts
                 </UButton>
 
@@ -75,7 +75,7 @@ function onClearCandidates() {
                         <UButton color="white" size="lg" @click="isGeneratingCandidatesModalOpen = false">
                             Cancel
                         </UButton>
-                        <UButton color="indigo" size="lg" @click="onGeneratePromptCandidates">
+                        <UButton color="orange" size="lg" @click="onGeneratePromptCandidates">
                             Generate
                         </UButton>
                     </div>

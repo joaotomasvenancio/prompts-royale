@@ -48,7 +48,7 @@ const { cost } = useAI()
             Settings
         </UButton>
         <ClientOnly>
-            <div class="bg-emerald-2/30 ring-emerald-5/50 text-emerald-7" font-bold ms-2 py-1 px-2 flex items-center u-ring-1 rounded>
+            <div class="bg-orange-2/30 ring-orange-5/50 text-orange-7" font-bold ms-2 py-1 px-2 flex items-center u-ring-1 rounded>
                 <UIcon name="i-tabler-currency-dollar text-4.5" />
                 {{ (cost || 0).toFixed(3) }}
             </div>

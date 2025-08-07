@@ -62,7 +62,7 @@ async function onClickGenerateExpectedOutput() {
                 <UButton
                     v-if="!testCases[index].expectedOutput.trim()"
                     color="white"
-                    icon="i-tabler-sparkles text-indigo text-4.5"
+                    icon="i-tabler-sparkles text-orange text-4.5"
                     size="xs"
                     :loading="isGeneratingExpectedOutput"
                     ms-auto

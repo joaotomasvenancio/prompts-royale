@@ -39,7 +39,7 @@ const battleItemList = computed(() => battles.value
                             <div flex gap-1>
                                 <span
                                     :class="[
-                                        battle.winner === 'a' && 'text-emerald-7 font-bold',
+                                        battle.winner === 'a' && 'text-orange-7 font-bold',
                                     ]"
                                 >
                                     Prompt #{{ battle.a + 1 }}
@@ -47,7 +47,7 @@ const battleItemList = computed(() => battles.value
                                 <span>vs</span>
                                 <span
                                     :class="[
-                                        battle.winner === 'b' && 'text-emerald-7 font-bold',
+                                        battle.winner === 'b' && 'text-orange-7 font-bold',
                                     ]"
                                 >
                                     Prompt #{{ battle.b + 1 }}
@@ -99,7 +99,7 @@ const battleItemList = computed(() => battles.value
                                     </div>
                                     <div
                                         p-2 rounded mt-1 :class="[
-                                            round.result === 'a' && 'bg-emerald-1',
+                                            round.result === 'a' && 'bg-orange-1',
                                             round.result === 'b' && 'bg-red-1',
                                             round.result === 'draw' && 'bg-blue-1',
                                         ]"
@@ -113,7 +113,7 @@ const battleItemList = computed(() => battles.value
                                     </div>
                                     <div
                                         p-2 rounded mt-1 :class="[
-                                            round.result === 'b' && 'bg-emerald-1',
+                                            round.result === 'b' && 'bg-orange-1',
                                             round.result === 'a' && 'bg-red-1',
                                             round.result === 'draw' && 'bg-blue-1',
                                         ]"

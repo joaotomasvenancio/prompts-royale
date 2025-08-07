@@ -107,7 +107,7 @@ function onClickAddTestCase() {
                 Add test cases to test the generated prompts. The prompts will be rated based on how well it performs on these test cases.
             </div>
 
-            <UButton icon="i-tabler-plus text-4.5 text-emerald" color="white" mt-2 @click="onClickAddTestCase">
+            <UButton icon="i-tabler-plus text-4.5 text-orange" color="white" mt-2 @click="onClickAddTestCase">
                 Add test case
             </UButton>
             <UTooltip
@@ -118,7 +118,7 @@ function onClickAddTestCase() {
                 ml-2
             >
                 <UButton
-                    icon="i-tabler-sparkles text-4.5 text-indigo" color="white" mt-2
+                    icon="i-tabler-sparkles text-4.5 text-orange" color="white" mt-2
                     :loading="isGeneratingTestCases"
                     @click="onClickGenerateTestCases"
                 >
@@ -163,7 +163,7 @@ function onClickAddTestCase() {
                     <UButton color="white" size="lg" @click="isGenerateTestCasesModalOpen = false">
                         Cancel
                     </UButton>
-                    <UButton color="indigo" size="lg" @click="onGenerateTestCases">
+                    <UButton color="orange" size="lg" @click="onGenerateTestCases">
                         Generate
                     </UButton>
                 </div>
@@ -181,7 +181,7 @@ function onClickAddTestCase() {
                             size="lg"
                             grow
                             :color="
-                                battlesToRun > 0 ? 'red' : 'indigo'
+                                battlesToRun > 0 ? 'red' : 'orange'
                             "
                             @click="runOrStopBattles"
                         >
